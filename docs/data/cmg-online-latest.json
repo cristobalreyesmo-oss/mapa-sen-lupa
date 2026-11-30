@@ -42153,12 +42153,12 @@
   ],
   "stale": true,
   "staleReason": "429  {\"message\":\"Too Many Requests\"}",
-  "lastFetchAttemptAt": "2026-11-29T21:55:44.240Z",
+  "lastFetchAttemptAt": "2026-11-30T03:01:03.149Z",
   "lastFetchAttempts": [
     {
       "path": "/costo-marginal-online/v4/findByDate",
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-29",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-30",
       "error": "429  {\"message\":\"Too Many Requests\"}"
     }
   ]

@@ -1,17 +1,17 @@
 {
   "id": "demanda-real",
   "ok": false,
-  "updatedAt": "2026-11-29T21:55:49.894Z",
+  "updatedAt": "2026-11-30T03:01:09.059Z",
   "source": "/demanda-real-estimada/v4/findByDate",
   "range": {
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-29"
+    "startDate": "2026-11-24",
+    "endDate": "2026-11-30"
   },
   "attempts": [
     {
       "path": "/demanda-real-estimada/v4/findByDate",
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-29",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-30",
       "rows": 0
     }
   ],
