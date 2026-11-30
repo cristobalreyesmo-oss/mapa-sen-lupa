@@ -1,1 +1,1 @@
-{"schema":"sen-live-demanda-v1","ok":false,"stale":false,"updatedAt":"2026-11-30T03:01:09.059Z","source":"/demanda-real-estimada/v4/findByDate","range":{"startDate":"2026-11-24","endDate":"2026-11-30"},"latest":null}
+{"schema":"sen-live-demanda-v1","ok":false,"stale":false,"updatedAt":"2026-11-30T13:25:47.925Z","source":"/demanda-real-estimada/v4/findByDate","range":{"startDate":"2026-11-24","endDate":"2026-11-30"},"latest":null}

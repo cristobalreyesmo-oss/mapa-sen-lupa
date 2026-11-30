@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:01:01.217Z",
+  "generatedAt": "2026-11-30T13:25:35.615Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
   "startDate": "2026-11-24",
   "endDate": "2026-11-30",
@@ -66,7 +66,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-11-30T03:01:05.797Z",
+      "updatedAt": "2026-11-30T13:25:45.167Z",
       "source": "/costo-marginal-real/v4/findByDate",
       "range": {
         "startDate": "2026-11-24",
@@ -88,7 +88,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-11-30T03:01:09.059Z",
+      "updatedAt": "2026-11-30T13:25:47.925Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
         "startDate": "2026-11-24",
@@ -158,7 +158,7 @@
       "id": "generacion-real",
       "file": "data/generacion-real-central-latest.json",
       "ok": false,
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}",
+      "error": "429  {\"message\":\"Too Many Requests\"}",
       "records": 0,
       "attempts": [
         {
@@ -189,19 +189,19 @@
           "path": "/generacion-real/v3/findByDate",
           "startDate": "2026-11-26",
           "endDate": "2026-11-26",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+          "error": "429  {\"message\":\"Too Many Requests\"}"
         },
         {
           "path": "/generacion-real/v3/findByDate",
           "startDate": "2026-11-25",
           "endDate": "2026-11-25",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+          "error": "429  {\"message\":\"Too Many Requests\"}"
         },
         {
           "path": "/generacion-real/v3/findByDate",
           "startDate": "2026-11-24",
           "endDate": "2026-11-24",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+          "error": "429  {\"message\":\"Too Many Requests\"}"
         }
       ]
     },
