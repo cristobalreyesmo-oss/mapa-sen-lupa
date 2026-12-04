@@ -1,17 +1,17 @@
 {
   "id": "cmg-real",
   "ok": false,
-  "updatedAt": "2026-12-03T19:02:29.226Z",
+  "updatedAt": "2026-12-04T09:55:20.924Z",
   "source": "/costo-marginal-real/v4/findByDate",
   "range": {
-    "startDate": "2026-11-27",
-    "endDate": "2026-12-03"
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-04"
   },
   "attempts": [
     {
       "path": "/costo-marginal-real/v4/findByDate",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-03",
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-04",
       "rows": 0
     }
   ],
