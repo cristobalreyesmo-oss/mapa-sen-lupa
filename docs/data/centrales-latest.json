@@ -1,13 +1,13 @@
 {
   "id": "centrales",
   "ok": false,
-  "updatedAt": "2026-12-04T18:30:19.467Z",
+  "updatedAt": "2026-12-05T01:13:23.516Z",
   "error": "502 Bad Gateway {\"message\": \"Internal server error\"}",
   "attempts": [
     {
       "path": "/centrales/v4/findByDate",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-04",
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
       "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
     }
   ],
