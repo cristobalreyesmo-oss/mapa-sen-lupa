@@ -1,8 +1,8 @@
 {
   "id": "generacion-real",
   "ok": false,
-  "updatedAt": "2026-12-06T04:17:31.749Z",
-  "error": "502 Bad Gateway {\"message\": \"Internal server error\"}",
+  "updatedAt": "2026-12-06T13:47:28.225Z",
+  "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>",
   "attempts": [
     {
       "path": "/generacion-real/v3/findByDate",
@@ -32,19 +32,7 @@
       "path": "/generacion-real/v3/findByDate",
       "startDate": "2026-12-02",
       "endDate": "2026-12-02",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+      "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>"
     }
   ],
   "records": []
