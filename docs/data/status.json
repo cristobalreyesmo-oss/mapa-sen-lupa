@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T15:57:54.300Z",
+  "generatedAt": "2026-12-11T07:53:28.235Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
-  "startDate": "2026-12-04",
-  "endDate": "2026-12-10",
+  "startDate": "2026-12-05",
+  "endDate": "2026-12-11",
   "cenWindowDays": 7,
   "globalWindow": {
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-10"
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-11"
   },
   "lookbackDays": 2,
   "cmgDays": 7,
@@ -53,8 +53,8 @@
       "attempts": [
         {
           "path": "/costo-marginal-online/v4/findByDate",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-10",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-11",
           "error": "429  {\"message\":\"Too Many Requests\"}"
         }
       ]
@@ -66,17 +66,17 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-10T15:57:59.177Z",
+      "updatedAt": "2026-12-11T07:53:32.415Z",
       "source": "/costo-marginal-real/v4/findByDate",
       "range": {
-        "startDate": "2026-12-04",
-        "endDate": "2026-12-10"
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-11"
       },
       "attempts": [
         {
           "path": "/costo-marginal-real/v4/findByDate",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-10",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-11",
           "rows": 0
         }
       ]
@@ -88,17 +88,17 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-10T15:58:01.055Z",
+      "updatedAt": "2026-12-11T07:53:34.931Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
-        "startDate": "2026-12-04",
-        "endDate": "2026-12-10"
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-11"
       },
       "attempts": [
         {
           "path": "/demanda-real-estimada/v4/findByDate",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-10",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-11",
           "rows": 0
         }
       ]
@@ -110,6 +110,12 @@
       "error": "502 Bad Gateway {\"message\": \"Internal server error\"}",
       "records": 0,
       "attempts": [
+        {
+          "path": "/potencia-transitada/v4/findByDate",
+          "startDate": "2026-12-11",
+          "endDate": "2026-12-11",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+        },
         {
           "path": "/potencia-transitada/v4/findByDate",
           "startDate": "2026-12-10",
@@ -145,12 +151,6 @@
           "startDate": "2026-12-05",
           "endDate": "2026-12-05",
           "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/potencia-transitada/v4/findByDate",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-04",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
         }
       ]
     },
@@ -163,8 +163,44 @@
       "attempts": [
         {
           "path": "/generacion-real/v3/findByDate",
+          "startDate": "2026-12-11",
+          "endDate": "2026-12-11",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+        },
+        {
+          "path": "/generacion-real/v3/findByDate",
           "startDate": "2026-12-10",
           "endDate": "2026-12-10",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+        },
+        {
+          "path": "/generacion-real/v3/findByDate",
+          "startDate": "2026-12-09",
+          "endDate": "2026-12-09",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+        },
+        {
+          "path": "/generacion-real/v3/findByDate",
+          "startDate": "2026-12-08",
+          "endDate": "2026-12-08",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+        },
+        {
+          "path": "/generacion-real/v3/findByDate",
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-07",
+          "error": "429  {\"message\":\"Too Many Requests\"}"
+        },
+        {
+          "path": "/generacion-real/v3/findByDate",
+          "startDate": "2026-12-06",
+          "endDate": "2026-12-06",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+        },
+        {
+          "path": "/generacion-real/v3/findByDate",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-05",
           "error": "400  <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <link href=\"https://d3oia8etllorh5.cloudfront.net/20240614193835/css/bootstrap.min.css\" rel=\"stylesheet\"\n        media=\"screen\" />\n    <link href=\"https://d3oia8etllorh5.cloudfront.net/20240614193835/css/cognito-login.css\" rel=\"styleshe"
         }
       ]
@@ -178,8 +214,8 @@
       "attempts": [
         {
           "path": "/centrales/v4/findByDate",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-10",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-11",
           "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
         }
       ]
