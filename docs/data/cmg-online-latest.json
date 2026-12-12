@@ -42224,14 +42224,14 @@
     }
   ],
   "stale": true,
-  "staleReason": "429  {\"message\":\"Too Many Requests\"}",
-  "lastFetchAttemptAt": "2026-12-11T07:53:30.399Z",
+  "staleReason": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
+  "lastFetchAttemptAt": "2026-12-12T00:54:33.128Z",
   "lastFetchAttempts": [
     {
       "path": "/costo-marginal-online/v4/findByDate",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-11",
-      "error": "429  {\"message\":\"Too Many Requests\"}"
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-12",
+      "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>"
     }
   ]
 }
