@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T15:09:15.265Z",
+  "generatedAt": "2026-12-13T05:55:55.041Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
-  "startDate": "2026-12-06",
-  "endDate": "2026-12-12",
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-13",
   "cenWindowDays": 7,
   "globalWindow": {
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-12"
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-13"
   },
   "lookbackDays": 2,
   "cmgDays": 7,
@@ -28,7 +28,7 @@
       "file": "data/cmg-online-latest.json",
       "ok": true,
       "stale": true,
-      "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>",
+      "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
       "records": 1627,
       "rawCount": 2000,
       "sampleKeys": [
@@ -53,9 +53,9 @@
       "attempts": [
         {
           "path": "/costo-marginal-online/v4/findByDate",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-12",
-          "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>"
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-13",
+          "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>"
         }
       ]
     },
@@ -63,26 +63,14 @@
       "id": "cmg-real",
       "file": "data/cmg-real-latest.json",
       "ok": false,
-      "error": "404 Not Found Error 404: Recurso no encontrado.",
+      "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
       "records": 0,
       "attempts": [
         {
           "path": "/costo-marginal-real/v4/findByDate",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-12",
-          "error": "404 Not Found"
-        },
-        {
-          "path": "/cmg-real/v4/findByDate",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-12",
-          "error": "404 Not Found Error 404: Recurso no encontrado."
-        },
-        {
-          "path": "/costos-marginales-reales/v4/findByDate",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-12",
-          "error": "404 Not Found Error 404: Recurso no encontrado."
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-13",
+          "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>"
         }
       ]
     },
@@ -93,17 +81,17 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-12T15:09:53.994Z",
+      "updatedAt": "2026-12-13T05:56:01.200Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
-        "startDate": "2026-12-06",
-        "endDate": "2026-12-12"
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-13"
       },
       "attempts": [
         {
           "path": "/demanda-real-estimada/v4/findByDate",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-12",
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-13",
           "rows": 0
         }
       ]
@@ -115,6 +103,12 @@
       "error": "502 Bad Gateway {\"message\": \"Internal server error\"}",
       "records": 0,
       "attempts": [
+        {
+          "path": "/potencia-transitada/v4/findByDate",
+          "startDate": "2026-12-13",
+          "endDate": "2026-12-13",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+        },
         {
           "path": "/potencia-transitada/v4/findByDate",
           "startDate": "2026-12-12",
@@ -150,12 +144,6 @@
           "startDate": "2026-12-07",
           "endDate": "2026-12-07",
           "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/potencia-transitada/v4/findByDate",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-06",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
         }
       ]
     },
@@ -168,14 +156,14 @@
       "attempts": [
         {
           "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-12",
-          "endDate": "2026-12-12",
-          "error": "429  {\"message\":\"Too Many Requests\"}"
+          "startDate": "2026-12-13",
+          "endDate": "2026-12-13",
+          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
         },
         {
           "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-11",
-          "endDate": "2026-12-11",
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-12",
           "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>"
         }
       ]
@@ -189,8 +177,8 @@
       "attempts": [
         {
           "path": "/centrales/v4/findByDate",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-12",
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-13",
           "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
         }
       ]
