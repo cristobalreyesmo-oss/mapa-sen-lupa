@@ -42225,7 +42225,7 @@
   ],
   "stale": true,
   "staleReason": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
-  "lastFetchAttemptAt": "2026-12-16T13:43:52.131Z",
+  "lastFetchAttemptAt": "2026-12-16T21:55:57.647Z",
   "lastFetchAttempts": [
     {
       "path": "/costo-marginal-online/v4/findByDate",

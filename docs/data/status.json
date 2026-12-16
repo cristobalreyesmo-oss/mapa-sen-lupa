@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:43:50.012Z",
+  "generatedAt": "2026-12-16T21:55:55.696Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
   "startDate": "2026-12-10",
   "endDate": "2026-12-16",
@@ -63,21 +63,26 @@
       "id": "cmg-real",
       "file": "data/cmg-real-latest.json",
       "ok": false,
+      "error": "404 Not Found Error 404: Recurso no encontrado.",
       "records": 0,
-      "rawCount": 0,
-      "sampleKeys": [],
-      "updatedAt": "2026-12-16T13:43:54.961Z",
-      "source": "/costo-marginal-real/v4/findByDate",
-      "range": {
-        "startDate": "2026-12-10",
-        "endDate": "2026-12-16"
-      },
       "attempts": [
         {
           "path": "/costo-marginal-real/v4/findByDate",
           "startDate": "2026-12-10",
           "endDate": "2026-12-16",
-          "rows": 0
+          "error": "404 Not Found"
+        },
+        {
+          "path": "/cmg-real/v4/findByDate",
+          "startDate": "2026-12-10",
+          "endDate": "2026-12-16",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
+        },
+        {
+          "path": "/costos-marginales-reales/v4/findByDate",
+          "startDate": "2026-12-10",
+          "endDate": "2026-12-16",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
         }
       ]
     },
@@ -88,7 +93,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-16T13:43:57.489Z",
+      "updatedAt": "2026-12-16T21:56:03.916Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
         "startDate": "2026-12-10",
@@ -158,7 +163,7 @@
       "id": "generacion-real",
       "file": "data/generacion-real-central-latest.json",
       "ok": false,
-      "error": "404 Not Found <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\"/>\r\n<title>404 - File or directory not found.",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "records": 0,
       "attempts": [
         {
@@ -171,37 +176,7 @@
           "path": "/generacion-real/v3/findByDate",
           "startDate": "2026-12-15",
           "endDate": "2026-12-15",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-14",
-          "endDate": "2026-12-14",
-          "error": "429  {\"message\":\"Too Many Requests\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-13",
-          "endDate": "2026-12-13",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-12",
-          "endDate": "2026-12-12",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-11",
-          "endDate": "2026-12-11",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-10",
-          "endDate": "2026-12-10",
-          "error": "404 Not Found <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\"/>\r\n<title>404 - File or directory not found."
+          "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
         }
       ]
     },

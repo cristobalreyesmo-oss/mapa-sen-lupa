@@ -1,24 +1,27 @@
 {
   "id": "cmg-real",
   "ok": false,
-  "updatedAt": "2026-12-16T13:43:54.961Z",
-  "source": "/costo-marginal-real/v4/findByDate",
-  "range": {
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-16"
-  },
+  "updatedAt": "2026-12-16T21:56:01.339Z",
+  "error": "404 Not Found Error 404: Recurso no encontrado.",
   "attempts": [
     {
       "path": "/costo-marginal-real/v4/findByDate",
       "startDate": "2026-12-10",
       "endDate": "2026-12-16",
-      "rows": 0
+      "error": "404 Not Found"
+    },
+    {
+      "path": "/cmg-real/v4/findByDate",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-16",
+      "error": "404 Not Found Error 404: Recurso no encontrado."
+    },
+    {
+      "path": "/costos-marginales-reales/v4/findByDate",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-16",
+      "error": "404 Not Found Error 404: Recurso no encontrado."
     }
   ],
-  "rawCount": 0,
-  "sampleKeys": [],
-  "sampleRows": [],
-  "records": [],
-  "hours": [],
-  "history": []
+  "records": []
 }
