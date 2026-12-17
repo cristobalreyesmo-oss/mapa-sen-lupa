@@ -42224,26 +42224,14 @@
     }
   ],
   "stale": true,
-  "staleReason": "404 Not Found Error 404: Recurso no encontrado.",
-  "lastFetchAttemptAt": "2026-12-17T14:50:37.558Z",
+  "staleReason": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
+  "lastFetchAttemptAt": "2026-12-17T19:26:35.096Z",
   "lastFetchAttempts": [
     {
       "path": "/costo-marginal-online/v4/findByDate",
       "startDate": "2026-12-11",
       "endDate": "2026-12-17",
-      "error": "404 Not Found"
-    },
-    {
-      "path": "/cmg-online/v4/findByDate",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-17",
-      "error": "404 Not Found Error 404: Recurso no encontrado."
-    },
-    {
-      "path": "/costos-marginales-online/v4/findByDate",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-17",
-      "error": "404 Not Found Error 404: Recurso no encontrado."
+      "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>"
     }
   ]
 }
