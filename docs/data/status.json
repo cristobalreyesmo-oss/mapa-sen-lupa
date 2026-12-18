@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:25:51.854Z",
+  "generatedAt": "2026-12-18T14:09:31.594Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
   "startDate": "2026-12-12",
   "endDate": "2026-12-18",
@@ -27,6 +27,8 @@
       "id": "cmg-online",
       "file": "data/cmg-online-latest.json",
       "ok": true,
+      "stale": true,
+      "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
       "records": 1627,
       "rawCount": 2000,
       "sampleKeys": [
@@ -53,7 +55,7 @@
           "path": "/costo-marginal-online/v4/findByDate",
           "startDate": "2026-12-12",
           "endDate": "2026-12-18",
-          "rows": 2000
+          "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>"
         }
       ]
     },
@@ -61,21 +63,26 @@
       "id": "cmg-real",
       "file": "data/cmg-real-latest.json",
       "ok": false,
+      "error": "404 Not Found Error 404: Recurso no encontrado.",
       "records": 0,
-      "rawCount": 0,
-      "sampleKeys": [],
-      "updatedAt": "2026-12-18T07:26:08.435Z",
-      "source": "/costo-marginal-real/v4/findByDate",
-      "range": {
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-18"
-      },
       "attempts": [
         {
           "path": "/costo-marginal-real/v4/findByDate",
           "startDate": "2026-12-12",
           "endDate": "2026-12-18",
-          "rows": 0
+          "error": "404 Not Found"
+        },
+        {
+          "path": "/cmg-real/v4/findByDate",
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-18",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
+        },
+        {
+          "path": "/costos-marginales-reales/v4/findByDate",
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-18",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
         }
       ]
     },
@@ -86,7 +93,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-18T07:26:10.828Z",
+      "updatedAt": "2026-12-18T14:09:48.345Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
         "startDate": "2026-12-12",

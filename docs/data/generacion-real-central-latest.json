@@ -1,7 +1,7 @@
 {
   "id": "generacion-real",
   "ok": false,
-  "updatedAt": "2026-12-18T07:26:23.682Z",
+  "updatedAt": "2026-12-18T14:10:01.858Z",
   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
   "attempts": [
     {
