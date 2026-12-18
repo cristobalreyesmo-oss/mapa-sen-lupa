@@ -1,24 +1,15 @@
 {
   "id": "demanda-real",
   "ok": false,
-  "updatedAt": "2026-12-17T22:56:01.826Z",
-  "source": "/demanda-real-estimada/v4/findByDate",
-  "range": {
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-17"
-  },
+  "updatedAt": "2026-12-18T01:51:51.065Z",
+  "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>",
   "attempts": [
     {
       "path": "/demanda-real-estimada/v4/findByDate",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-17",
-      "rows": 0
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-18",
+      "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>"
     }
   ],
-  "rawCount": 0,
-  "sampleKeys": [],
-  "records": [],
-  "hours": [],
-  "values": [],
-  "unit": "MWh"
+  "records": []
 }
