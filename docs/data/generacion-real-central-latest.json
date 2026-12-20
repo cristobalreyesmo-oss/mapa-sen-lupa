@@ -1,50 +1,14 @@
 {
   "id": "generacion-real",
   "ok": false,
-  "updatedAt": "2026-12-20T13:19:24.742Z",
-  "error": "502 Bad Gateway {\"message\": \"Internal server error\"}",
+  "updatedAt": "2026-12-20T17:52:15.006Z",
+  "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
   "attempts": [
     {
       "path": "/generacion-real/v3/findByDate",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "error": "404 Not Found <!DOCTYPE html>\n<html>\n<head><title>404 No Such Service</title></head>\n<body bgcolor=\"white\">\n<center><h1>404 No Such Service</h1></center>\n</body>\n</html>"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-    },
-    {
-      "path": "/generacion-real/v3/findByDate",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     }
   ],
   "records": []

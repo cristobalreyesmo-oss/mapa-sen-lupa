@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:18:20.607Z",
+  "generatedAt": "2026-12-20T17:51:50.161Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
   "startDate": "2026-12-14",
   "endDate": "2026-12-20",
@@ -27,8 +27,6 @@
       "id": "cmg-online",
       "file": "data/cmg-online-latest.json",
       "ok": true,
-      "stale": true,
-      "error": "404 Not Found Error 404: Recurso no encontrado.",
       "records": 1627,
       "rawCount": 2000,
       "sampleKeys": [
@@ -44,30 +42,18 @@
         "fecha_hora",
         "fecha_minuto"
       ],
-      "updatedAt": "2026-12-18T22:31:05.123Z",
+      "updatedAt": "2026-12-20T17:51:59.108Z",
       "source": "/costo-marginal-online/v4/findByDate",
       "range": {
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-18"
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-20"
       },
       "attempts": [
         {
           "path": "/costo-marginal-online/v4/findByDate",
           "startDate": "2026-12-14",
           "endDate": "2026-12-20",
-          "error": "404 Not Found"
-        },
-        {
-          "path": "/cmg-online/v4/findByDate",
-          "startDate": "2026-12-14",
-          "endDate": "2026-12-20",
-          "error": "404 Not Found Error 404: Recurso no encontrado."
-        },
-        {
-          "path": "/costos-marginales-online/v4/findByDate",
-          "startDate": "2026-12-14",
-          "endDate": "2026-12-20",
-          "error": "404 Not Found Error 404: Recurso no encontrado."
+          "rows": 2000
         }
       ]
     },
@@ -75,14 +61,14 @@
       "id": "cmg-real",
       "file": "data/cmg-real-latest.json",
       "ok": false,
-      "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>",
+      "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
       "records": 0,
       "attempts": [
         {
           "path": "/costo-marginal-real/v4/findByDate",
           "startDate": "2026-12-14",
           "endDate": "2026-12-20",
-          "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>"
+          "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>"
         }
       ]
     },
@@ -93,7 +79,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-20T13:19:04.497Z",
+      "updatedAt": "2026-12-20T17:52:02.828Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
         "startDate": "2026-12-14",
@@ -163,50 +149,14 @@
       "id": "generacion-real",
       "file": "data/generacion-real-central-latest.json",
       "ok": false,
-      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "records": 0,
       "attempts": [
         {
           "path": "/generacion-real/v3/findByDate",
           "startDate": "2026-12-20",
           "endDate": "2026-12-20",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-19",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-18",
-          "endDate": "2026-12-18",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-17",
-          "endDate": "2026-12-17",
-          "error": "404 Not Found <!DOCTYPE html>\n<html>\n<head><title>404 No Such Service</title></head>\n<body bgcolor=\"white\">\n<center><h1>404 No Such Service</h1></center>\n</body>\n</html>"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-16",
-          "endDate": "2026-12-16",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-15",
-          "endDate": "2026-12-15",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
-        },
-        {
-          "path": "/generacion-real/v3/findByDate",
-          "startDate": "2026-12-14",
-          "endDate": "2026-12-14",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+          "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
         }
       ]
     },
