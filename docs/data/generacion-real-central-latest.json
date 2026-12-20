@@ -1,14 +1,20 @@
 {
   "id": "generacion-real",
   "ok": false,
-  "updatedAt": "2026-12-19T23:14:31.507Z",
-  "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>",
+  "updatedAt": "2026-12-20T01:55:18.517Z",
+  "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
   "attempts": [
+    {
+      "path": "/generacion-real/v3/findByDate",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+    },
     {
       "path": "/generacion-real/v3/findByDate",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
-      "error": "504 Gateway Time-out <html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>"
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     }
   ],
   "records": []
