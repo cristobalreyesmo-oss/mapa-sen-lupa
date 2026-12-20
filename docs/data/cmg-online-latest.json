@@ -42222,5 +42222,28 @@
         }
       ]
     }
+  ],
+  "stale": true,
+  "staleReason": "404 Not Found Error 404: Recurso no encontrado.",
+  "lastFetchAttemptAt": "2026-12-20T20:50:03.838Z",
+  "lastFetchAttempts": [
+    {
+      "path": "/costo-marginal-online/v4/findByDate",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "error": "404 Not Found"
+    },
+    {
+      "path": "/cmg-online/v4/findByDate",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "error": "404 Not Found Error 404: Recurso no encontrado."
+    },
+    {
+      "path": "/costos-marginales-online/v4/findByDate",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "error": "404 Not Found Error 404: Recurso no encontrado."
+    }
   ]
 }
