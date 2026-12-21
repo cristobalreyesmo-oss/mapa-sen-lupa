@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:58:58.426Z",
+  "generatedAt": "2026-12-21T11:30:18.390Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
   "startDate": "2026-12-15",
   "endDate": "2026-12-21",
@@ -28,7 +28,7 @@
       "file": "data/cmg-online-latest.json",
       "ok": true,
       "stale": true,
-      "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>",
+      "error": "404 Not Found Error 404: Recurso no encontrado.",
       "records": 1627,
       "rawCount": 2000,
       "sampleKeys": [
@@ -55,7 +55,19 @@
           "path": "/costo-marginal-online/v4/findByDate",
           "startDate": "2026-12-15",
           "endDate": "2026-12-21",
-          "error": "403 Forbidden <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>"
+          "error": "404 Not Found"
+        },
+        {
+          "path": "/cmg-online/v4/findByDate",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-21",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
+        },
+        {
+          "path": "/costos-marginales-online/v4/findByDate",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-21",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
         }
       ]
     },
@@ -63,21 +75,26 @@
       "id": "cmg-real",
       "file": "data/cmg-real-latest.json",
       "ok": false,
+      "error": "404 Not Found Error 404: Recurso no encontrado.",
       "records": 0,
-      "rawCount": 0,
-      "sampleKeys": [],
-      "updatedAt": "2026-12-21T03:59:02.551Z",
-      "source": "/costo-marginal-real/v4/findByDate",
-      "range": {
-        "startDate": "2026-12-15",
-        "endDate": "2026-12-21"
-      },
       "attempts": [
         {
           "path": "/costo-marginal-real/v4/findByDate",
           "startDate": "2026-12-15",
           "endDate": "2026-12-21",
-          "rows": 0
+          "error": "404 Not Found"
+        },
+        {
+          "path": "/cmg-real/v4/findByDate",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-21",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
+        },
+        {
+          "path": "/costos-marginales-reales/v4/findByDate",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-21",
+          "error": "404 Not Found Error 404: Recurso no encontrado."
         }
       ]
     },
@@ -88,7 +105,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-21T03:59:04.895Z",
+      "updatedAt": "2026-12-21T11:30:30.137Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
         "startDate": "2026-12-15",
