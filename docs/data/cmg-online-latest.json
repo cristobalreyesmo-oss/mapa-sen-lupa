@@ -42225,7 +42225,7 @@
   ],
   "stale": true,
   "staleReason": "404 Not Found Error 404: Recurso no encontrado.",
-  "lastFetchAttemptAt": "2026-12-23T15:26:24.328Z",
+  "lastFetchAttemptAt": "2026-12-23T20:48:47.257Z",
   "lastFetchAttempts": [
     {
       "path": "/costo-marginal-online/v4/findByDate",
