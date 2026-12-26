@@ -1,7 +1,7 @@
 {
   "id": "cmg-online",
   "ok": true,
-  "updatedAt": "2026-12-26T03:11:11.648Z",
+  "updatedAt": "2026-12-26T19:50:27.825Z",
   "source": "/costo-marginal-online/v4/findByDate",
   "range": {
     "startDate": "2026-12-20",
@@ -42221,17 +42221,6 @@
           "value": 34.30988
         }
       ]
-    }
-  ],
-  "stale": true,
-  "staleReason": "429  {\"message\":\"Too Many Requests\"}",
-  "lastFetchAttemptAt": "2026-12-26T15:57:09.968Z",
-  "lastFetchAttempts": [
-    {
-      "path": "/costo-marginal-online/v4/findByDate",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-26",
-      "error": "429  {\"message\":\"Too Many Requests\"}"
     }
   ]
 }
