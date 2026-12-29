@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:46:00.378Z",
+  "generatedAt": "2026-12-29T22:29:52.111Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
   "startDate": "2026-12-23",
   "endDate": "2026-12-29",
@@ -66,7 +66,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-29T16:46:07.816Z",
+      "updatedAt": "2026-12-29T22:29:55.718Z",
       "source": "/costo-marginal-real/v4/findByDate",
       "range": {
         "startDate": "2026-12-23",
@@ -88,7 +88,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2026-12-29T16:46:10.273Z",
+      "updatedAt": "2026-12-29T22:29:57.545Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
         "startDate": "2026-12-23",
@@ -195,7 +195,7 @@
           "path": "/generacion-real/v3/findByDate",
           "startDate": "2026-12-24",
           "endDate": "2026-12-24",
-          "error": "502 Bad Gateway {\"message\": \"Internal server error\"}"
+          "error": "429  {\"message\":\"Too Many Requests\"}"
         },
         {
           "path": "/generacion-real/v3/findByDate",
