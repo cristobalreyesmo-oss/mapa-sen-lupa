@@ -1,7 +1,7 @@
 {
   "id": "demanda-real",
   "ok": false,
-  "updatedAt": "2026-12-31T03:14:52.799Z",
+  "updatedAt": "2026-12-31T10:54:10.143Z",
   "source": "/demanda-real-estimada/v4/findByDate",
   "range": {
     "startDate": "2026-12-25",

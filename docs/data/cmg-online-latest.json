@@ -42225,7 +42225,7 @@
   ],
   "stale": true,
   "staleReason": "429  {\"message\":\"Too Many Requests\"}",
-  "lastFetchAttemptAt": "2026-12-31T03:14:48.618Z",
+  "lastFetchAttemptAt": "2026-12-31T10:54:04.290Z",
   "lastFetchAttempts": [
     {
       "path": "/costo-marginal-online/v4/findByDate",
