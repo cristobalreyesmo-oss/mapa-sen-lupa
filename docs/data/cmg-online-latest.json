@@ -42222,5 +42222,16 @@
         }
       ]
     }
+  ],
+  "stale": true,
+  "staleReason": "429  {\"message\":\"Too Many Requests\"}",
+  "lastFetchAttemptAt": "2027-01-02T15:37:49.976Z",
+  "lastFetchAttempts": [
+    {
+      "path": "/costo-marginal-online/v4/findByDate",
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "error": "429  {\"message\":\"Too Many Requests\"}"
+    }
   ]
 }
