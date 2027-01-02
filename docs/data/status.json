@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:38:54.251Z",
+  "generatedAt": "2027-01-02T08:28:30.958Z",
   "baseUrl": "https://sipub.api.coordinador.cl:443",
   "startDate": "2026-12-27",
   "endDate": "2027-01-02",
@@ -42,7 +42,7 @@
         "fecha_hora",
         "fecha_minuto"
       ],
-      "updatedAt": "2027-01-02T01:39:03.894Z",
+      "updatedAt": "2027-01-02T08:28:41.873Z",
       "source": "/costo-marginal-online/v4/findByDate",
       "range": {
         "startDate": "2026-12-27",
@@ -64,7 +64,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2027-01-02T01:39:06.539Z",
+      "updatedAt": "2027-01-02T08:28:43.902Z",
       "source": "/costo-marginal-real/v4/findByDate",
       "range": {
         "startDate": "2026-12-27",
@@ -86,7 +86,7 @@
       "records": 0,
       "rawCount": 0,
       "sampleKeys": [],
-      "updatedAt": "2027-01-02T01:39:08.862Z",
+      "updatedAt": "2027-01-02T08:28:45.360Z",
       "source": "/demanda-real-estimada/v4/findByDate",
       "range": {
         "startDate": "2026-12-27",
